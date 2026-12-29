@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/mlxlink_exporter/complexity",
   "ref": "refs/heads/main",
-  "commit": "705c08882e87444affe534118414a757a0ac6a43",
+  "commit": "c0c81ac950ff352bcbc25f006d5334621a281798",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-12-28T13:43:48.602484923Z",
+  "timestamp": "2026-12-29T02:20:07.127915888Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
